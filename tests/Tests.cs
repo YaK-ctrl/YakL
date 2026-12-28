@@ -2880,7 +2880,7 @@ static class Tests {
     Console.WriteLine("      " + string.Join(", ", usual.Select(x => x.Key + " " + x.Value)));
     var files = Directory.GetFiles(box, "*", SearchOption.AllDirectories)
         .Where(f => !f.StartsWith(Paths.Data) && !f.EndsWith(".exe") && new FileInfo(f).Length < 1 << 20).ToList();
-    var clock = new System.Diagnostics.Stopwatch();
+    var clock = new System.Diagnostics.Stopwatch(); string slow = "";
     long worst = 0;
     var reg = Reg.Fake;
     for (int k = 0; k < rounds; k++) {
@@ -2906,7 +2906,7 @@ static class Tests {
       foreach (var s in Stores.All) {
         clock.Restart();
         try { count(s); } catch (Exception e) { Ok("round " + k + ", " + s.Id + " fails after " + what + ": " + e, false); }
-        if (clock.ElapsedMilliseconds > worst) worst = clock.ElapsedMilliseconds;
+        if (clock.ElapsedMilliseconds > worst) { worst = clock.ElapsedMilliseconds; slow = s.Id + " after " + what; }
       }
       try {
         Loads.Now(); Loads.Busy(); Wishes.Account(SteamStore.Root);
@@ -2916,7 +2916,7 @@ static class Tests {
       Reg.Fake = reg;
       if (bad > 5) break;
     }
-    Ok("a scan never takes long: " + worst + " ms", worst < 3000);
+    Ok("a scan never takes long: " + worst + " ms, " + slow, worst < 3000);
     foreach (var s in Stores.All) Same("everything is back: " + s.Id, count(s), usual[s.Id]);
   }
   static void Pump() {

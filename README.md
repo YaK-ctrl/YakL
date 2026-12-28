@@ -53,7 +53,7 @@ And it is tiny: **one file of about 1 MB**. Nothing to install, no account, no a
 
 You need 64-bit Windows 10 (version 1903 or newer) or Windows 11. Nothing else.
 
-1. Download `YakL.exe` from the Releases page.
+1. Download `YakL.exe` from the [Releases](https://github.com/YaK-ctrl/YakL/releases/latest) page.
 2. Put it in any folder and start it.
 
 Windows may say that the publisher is unknown: the program has no paid signature. The whole source code is here, and you can build the program yourself in a few seconds.
