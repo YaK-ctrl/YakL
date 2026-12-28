@@ -97,8 +97,10 @@ static class Known {
   public static string Full(string p) {
     try {
       if (string.IsNullOrWhiteSpace(p)) return "";
-      string r = Path.GetFullPath(p.Trim().Trim('"').Replace('/', '\\')).TrimEnd('\\');
-      return r.EndsWith(":") ? r + "\\" : r;      // "D:" alone would mean the current folder of that disk
+      p = p.Trim().Trim('"').Replace('/', '\\'); if (p.Length == 2 && p[1] == ':') p += "\\";      // "D:" alone means the current folder of that disk
+      if (!Regex.IsMatch(p, @"^([A-Za-z]:\\|\\\\)")) return "";      // a part of a path would mean some place beside the launcher
+      string r = Path.GetFullPath(p).TrimEnd('\\');
+      return r.EndsWith(":") ? r + "\\" : r;
     } catch { return ""; }
   }
 }
@@ -658,6 +660,7 @@ static class Folders {
     } catch { }
   }
   public static string GuessExe(string dir) {
+    if (Path.GetPathRoot(dir) == dir) return null;      // a whole disk is not a game
     var l = new List<string>(); Walk(dir, 0, l); string folder = Text.Norm(Path.GetFileName(dir.TrimEnd('\\')));
     var good = l.Where(x => !Bad.IsMatch(Path.GetFileNameWithoutExtension(x))).ToList();
     // "Server Simulator" with ServerSimulator.exe: a word of a service program, but the whole name is that of the folder

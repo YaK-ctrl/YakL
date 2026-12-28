@@ -2916,6 +2916,10 @@ static class Tests {
       Reg.Fake = reg;
       if (bad > 5) break;
     }
+    Same("a disk", Known.Full("C:"), "C:\\"); Same("a disk with a slash", Known.Full("c:/"), "c:\\"); Same("a folder", Known.Full(" \"D:/Games/One/\" "), "D:\\Games\\One");
+    Same("a network folder", Known.Full("\\\\nas\\games\\"), "\\\\nas\\games");
+    foreach (string x in new[] { "..", "Games", "C:Games", "\\Games", ".", "" }) Same("not a whole path: " + x, Known.Full(x), "");
+    Ok("a whole disk is not a game", Folders.GuessExe("C:\\") == null);
     Ok("a scan never takes long: " + worst + " ms, " + slow, worst < 3000);
     foreach (var s in Stores.All) Same("everything is back: " + s.Id, count(s), usual[s.Id]);
   }
