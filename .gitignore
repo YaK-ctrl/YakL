@@ -1,0 +1,8 @@
+out*/
+data/
+*.log
+log.txt
+portable.txt
+.vs/
+bin/
+obj/

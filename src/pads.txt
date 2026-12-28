@@ -1,0 +1,875 @@
+# Buttons of controllers: maker and model, then the number of every button (0-9, a-v, "-" is not a button), then the name.
+# Made by tools\make-pads.ps1 from SDL_GameControllerDB: https://github.com/mdqinc/SDL_GameControllerDB
+# This is an altered, shortened version. The original: Copyright (C) 1997-2025 Sam Lantinga <slouken@libsdl.org>
+# This software is provided 'as-is', without any express or implied warranty. In no event will the authors be held
+# liable for any damages arising from the use of this software. Permission is granted to anyone to use this software
+# for any purpose, including commercial applications, and to alter it and redistribute it freely, subject to the
+# following restrictions: 1. The origin of this software must not be misrepresented; you must not claim that you wrote
+# the original software. If you use this software in a product, an acknowledgment in the product documentation would be
+# appreciated but is not required. 2. Altered source versions must be plainly marked as such, and must not be
+# misrepresented as being the original software. 3. This notice may not be removed or altered from any source distribution.
+00090000 01346275-8------- Elecom JC-U609
+00100082 1203456789--c---- Akishop Customs PS360 Fightstick
+001200e5 01347265-8------- Elecom JC-U909Z
+00125010 1245678930--a---- Elecom JC-U911
+00790002 2130456789ab----- King PS3 Controller
+00790007 2130456789ab----- Betop Controller
+0079000a 2130456789ab----- USB Controller
+00790011 1203647589------- Retro Controller
+00790016 1203456789------- Retro Fighters D6
+00790122 2130456789ab----- PC Controller
+00790126 2130456789ab----- TGZ Controller
+00791800 1203456789ab----- Mayflash Wii U Pro Adapter
+00791803 2301456789--b---- Mayflash Wii DolphinBar
+00791804 0123-5--67------- Super Famicom Controller
+0079181a 1203456789abc---- Venom PS4 Arcade Joystick
+0079181b 1203456789abc---- Venom PS4 Arcade Joystick
+0079181c 01346789abdef---- TGZ Controller
+00791824 013462---9------- Mega Drive Controller
+00791830 1203456789------- Mayflash F300 Arcade Joystick
+00791843 120347---9------- Mayflash GameCube Adapter
+00791844 1203-7---9------- Mayflash GameCube Controller
+00791845 1023-7---9------- NEXiLUX GameCube Adapter
+00791846 1023-7---9------- GameCube Adapter
+00791847 1023-7---9---cefd GameCube Controller
+0079184f 01346789abdec---- ZDT Android Controller
+00791879 12--6-97-8------- Mayflash N64 Adapter
+0079188f 213045--89ab----- Rapoo Gamepad
+007918ae 0134-6-279---2efd Mega Drive Controller
+007918d2 2130456789abc---- Mayflash Magic NS
+007918d4 012345--6789----- GPD Win
+0079954e 12--754--9------- Hyperkin N64 Adapter
+009fbbad 1230456798------- MaxJoypad Virtual Gamepad
+00e0410e 012345--6798----- Technosaurus Magic Gamepad
+00ff01cb 012345--67------- Sony PlayStation Portable
+01111419 0134--67-bde----- SteelSeries
+01111431 01346789abde----- SteelSeries Stratus Duo
+01710419 103254--a687b---- Amazon Luna Controller
+018b0123 2301456789-b----- Joytech JS-112
+03141809 012345--67------- SNES Controller
+03f0048d 01346789ab--c---- HyperX Clutch
+040397c1 041567--23------- Retrode Adapter
+040b6530 2130456789ab----- USB Controller
+040b6533 01------23------- Competition Pro
+041100c6 012345--67------- FC801
+04284001 1203456789------- Gravis GamePad Pro
+044f0f07 89abdcef4567-0123 Dual Power
+044fb10a 01234697ca--b---- T16000M
+044fb300 021346579abc8---- Thrustmaster Firestorm Dual Power
+044fb304 0213465789ab----- Thrustmaster Firestorm Dual Power
+044fb312 0213465789ab----- Dual Power 3
+044fb315 0213465789ab----- Thrustmaster Dual Analog 4
+044fb320 0213465789ab----- Dual Trigger
+044fb323 1203456789ab----- Thrustmaster Dual Trigger PlayStation Co
+044fb326 012345--6789----- GP XID
+044fb328 1203456789ab----- Score A
+044fd001 0213465789ab----- Rumble Force
+044fd003 120345--89ab----- Thrustmaster Run N Drive PlayStation Con
+044fd007 1203456789abc---- TMini
+044fd008 120345--89ab----- Thrustmaster Run N Drive PlayStation Con
+044fd009 1203456789ab----- Thrustmaster Run N Drive PlayStation Con
+044fd00e 120345--89abc---- Thrustmaster eSwap Pro Controller
+0458100a 0134678952------- Trust Sight Fighter
+045e0003 0134657298------- Microsoft SideWinder
+045e0007 0134657289------- Microsoft SideWinder
+045e000e 0134627598------- Microsoft SideWinder Freestyle Pro
+045e0027 0123--45--------- Microsoft SideWinder Plug and Play
+045e0028 3210678-45------- Microsoft Dual Strike
+045e0202 012354ab7689----- Xbox Controller
+045e0285 012345--6789----- Xbox Controller
+045e0287 012354a77689----- Xbox Controller
+045e0289 0123ab547689----- Xbox Controller
+045e028e 012345--6789----- Xbox 360 Controller
+045e0291 012345--6789----- Xbox 360 Controller
+045e02a1 012345--6789----- Xbox 360 Receiver
+045e02d1 012345--6789----- Xbox One Controller
+045e02dd 012345--6789----- Xbox One Controller
+045e02e0 012345--6789----- Xbox One Controller
+045e02e3 012345--6789----- Xbox One Controller
+045e02ea 012345--6789----- Xbox One Controller
+045e02fd 012345--6789----- Xbox One Controller
+045e02ff 012345--6789a---- Xbox One Controller
+045e0719 012345--6789----- Xbox 360 Controller
+045e0b0a 012345--6789----- Xbox Adaptive Controller
+045e0b0c 012345--6789----- Xbox One Controller
+045e0b13 012345--6789a---- Xbox Series Controller
+046dc209 01346572a8------- Logitech WingMan
+046dc20a 013465728-------- Logitech WingMan RumblePad
+046dc20b 013467--2885----- Logitech WingMan Action Pad
+046dc211 014-9a678-52----- Logitech WingMan Cordless
+046dc216 1203456789ab----- Logitech Dual Action
+046dc218 1203456789ab----- Logitech F510
+046dc219 1203456789ab----- Logitech F710
+046dc21a 1203456789------- Logitech Precision
+046dc21d 012345--6789----- Logitech F310
+046dc21e 012345--6789----- Logitech F510
+046dc21f 012345--6789----- Logitech F710
+046dc242 012345--6789----- ChillStream
+046dca84 012354ab7689----- Precision
+046dca88 012354ab7689----- Thunderpad
+046dcad1 1203456789ab----- Logitech ChillStream
+046dcad2 1203456789abc---- Logitech Cordless Precision
+047d4003 0134-5-2a8-9----- Xterminator Digital Gamepad
+047d4005 1203456789------- Gravis Eliminator Pro
+047d4006 1203456798------- Eliminator AfterShock
+047d4008 120345----------- Gravis Destroyer Tilt
+04b4010a 01346572-8------- Sega Saturn Controller
+04b42410 01346789abde----- Flydigi Apex
+04b42411 01236789abcd----- Flydigi Vader 2
+04b42412 01346789abcd----- Flydigi Vader 2
+04b4c681 2130456789ab----- USB Controller
+04d8e686 0134-5-2-8------- Sega Multi Controller
+04d90002 2130674589ab----- TwinShock PS2 Controller
+04d90f16 2130674589ab----- Sony PlayStation Adapter
+04e8a000 013467--ab------- Samsung EIGP20
+04fc5002 0134657289------- Easy Grip
+05009b28 12036745-9------- Sega Saturn Adapter
+05021309 01346789abdec---- Anbernic RG P01
+050d0802 0123465789------- Belkin Nostromo N40
+050d0803 012346578acb9---- Belkin Nostromo N45
+054c0268 213067--98abc---- PS3 Controller
+054c05c4 120345--89abc---- PS4 Controller
+054c05c5 120345--89ab----- CronusMax Adapter
+054c09cc 120345--89abc---- PS4 Controller
+054c0ba0 120345--89abc---- PS4 Controller
+054c0cda 2130674589------- Sony PlayStation Classic Controller
+054c0ce6 120345--89abc---- PS5 Controller
+054c0df2 120345--89abc---- PS5 Controller
+054c0e5f 120345--89abc---- PS5 Access Controller
+054c1337 120345--89---cdfe Sony PlayStation Vita
+056e2003 23014567ab89c---- Elecom U3613M
+056e2005 23014567ab89----- Elecom P301U PlayStation Adapter
+056e2007 2301456789------- Elecom W01U
+056e200a 23018bcdhkef----- Elecom DUX60 MMO
+056e200e 23014567ab89----- Elecom U3912T
+056e200f 23014567ab89----- Elecom U4013S
+056e2010 23014567ab89----- Elecom U4113S
+056e2013 1203456789abc---- Elecom U4113
+057e0330 0132674589bc-defg Wii U Pro
+057e2006 012345--d8a------ Nintendo Joy-Con (L)
+057e2007 012345--c9b------ Nintendo Joy-Con (R)
+057e2009 0123456789abc---- Nintendo Switch Pro Controller
+057e2017 0123456f89------- NSO SNES Controller
+057e2019 10--456a-9--c---- NSO N64 Controller
+057e2069 0123c4d5e6f7gb8a9 Nintendo Switch 2 Pro Controller
+057e2073 1302d5c4-6--gb8a9 NSO GameCube Controller
+05832050 01234567ab89----- PSX
+05832060 0123485967------- Retro Controller
+05832061 02134567--------- Sanwa Smart Grip II
+05833051 0134657289------- InterAct ActionPad
+05833070 0134697852------- Rockfire Space Ranger
+05835200 0134657289--a---- Rockfire CosmoVoyager
+05836001 01446273--------- Arcade
+05836009 01456273--------- Revenger
+0583a000 01234567--------- Rockfire MaxFire G08XU
+0583a009 0123456789ab----- Genius
+0583b031 0123456789ab----- Genius Maxfire Blaze 3
+05a03232 013467--ab------- 8BitDo Zero
+05ac022c 01348967abdec---- Ipega Controller
+05ac022d 01346789abde----- GameSir G4
+05ac033d 01346789abde----- GameSir G3
+05ac044d 01346789abde----- GameSir G4
+05ac055b 2130456789abc---- GameSir G3w
+05ac056b 01346789abde----- GT2a
+05ac057a gjhi6789abd-c---- Gamesir G5
+05ac061a 01346789abdef---- GameSir T3 2.02
+05b81002 2130456789abc---- Trust Gamepad
+05b81004 2301456789ab----- Elecom Gamepad
+05b81006 2301456789ab----- Elecom Gamepad
+05e30596 2130674598ab----- Sony PlayStation Adapter
+05ef0003 23014567ab89----- InterAct AxisPad
+05fd0239 34016789-a25----- InterAct Hammerhead
+05fd0253 34016275--------- InterAct ProPad
+05fd262a 34016789ab------- InterAct Hammerhead FX
+05fd262f 45126789ab------- InterAct Hammerhead FX
+05fd3000 34016275--------- Interact GoPad
+05fd3002 23014567ab89----- InterAct AxisPad
+062a0020 01235467dcef-89ab Xbox Controller
+062a2410 0123456789abc---- Matricom
+066270d5 2103456789abc---- PowerA PS3 Controller
+06630102 23014567--------- Sanwa Virtua Grip
+06a30107 23016475--------- Saitek P220
+06a30109 23016475--89----- Saitek P880
+06a3040b 1203456789abc---- Saitek P990
+06a3040c 12034567c9ab8---- Saitek P2900
+06a30621 1203456789abc---- Saitek PS1000 PlayStation Controller
+06a35f0d 1203456798------- Saitek P2600
+06a3f518 1203456789ab----- Saitek P3200
+06a3f51a 1203456789ab----- Saitek Cyborg
+06a3f620 1203456789abc---- Saitek PS2700 PlayStation Controller
+06a3f622 120345--89ab----- Cyborg V.3 Rumble
+06a3f623 1203456789abc---- Saitek Cyborg
+06a3ff0c 23014567ba89----- Saitek P2500 Force Rumble
+06a3ff0d 1203456798ab----- Saitek P2600
+06d6002a 01346572--------- Trust 850F
+06f70001 03--679--8---abcd N64 Adaptoid
+06f8a300 76450213ac89----- DA Leader
+06f8a301 97840213-cab----- Firestorm
+07382217 0123------------- Speedlink Competition Pro
+07383180 120345--89ab----- Mad Catz Alpha PS3 Fightstick
+07383187 1203456789------- Mad Catz PlayStation Fightstick
+07383250 1203456789abc---- Mad Catz Fightpad Pro PS3 Controller
+07383282 1203456789------- Mad Catz PlayStation Brawlpad
+07383285 1203456789--c---- Mad Catz Arcade TES PS3 Fightstick
+07383384 1203456789abc---- Mad Catz TES PS3 Fightstick
+07383480 1203456789--c---- Mad Catz TE2 PS3 Fightstick
+07383481 1203756489abc---- Mad Catz TE2 PS3 Fightstick
+07384426 012345ab6879----- Xbox 360 Controller
+07384516 012354ab7689----- Xbox Controller
+07384520 1203456789ab----- Xbox 360 Controller
+07384526 012345ab6789----- Xbox Controller
+07384536 012354ab7689----- Xbox Controller
+07384556 012345--6789----- Lynx
+07384586 012345--6789----- Xbox Controller
+07384716 012345--6789----- Xbox 360 Controller
+07384718 0123458967------- Mad Catz Street Fighter 4 Xbox 360 Fight
+07384726 012345ab6789----- Xbox 360 Controller
+07384728 012345ab67------- Xbox 360 Fightpad
+07384736 012345ab6789----- Xbox 360 Controller
+07384738 012345ab67------- Street Fighter Fightstick TE
+07385262 1203456789abc---- Mad Catz Micro CTRLR
+07385263 1203456789ab----- Mad Catz CTRLR
+07385266 1203456789abc---- Mad Catz CTRLR
+07388180 1203456789--c---- Mad Catz SFV Arcade Alpha PS4 Fightstick
+07388250 120345--89abc---- Mad Catz Fightpad Pro PS4 Controller
+07388263 1203456789abc---- MLG PS3 Controller
+07388384 120345--89abc---- Mad Catz TES PS4 Fightstick
+07388480 120345--89--c---- Mad Catz TE2 PS4 Fightstick
+07388481 120354-789abc---- Mad Catz TE2 PS4 Fightstick
+07388818 0123547689--c---- Mad Catz SFIV PS3 Fightstick
+07388838 1203456789--c---- Mad Catz Arcade TES Plus PS3 Fightstick
+0738a856 1203456789abc---- Mad Catz PS3 Controller
+0738b726 012345--6789----- Xbox 360 Controller
+0738b738 0123458967------- Mad Catz Fightstick TE
+0738beef 012345--6789----- NEO SE
+0738cb02 012345--67ab----- Cyborg
+073ba104 0213694578------- SFX
+07730104 01------23------- Sanwa PlayOnline Mobile
+07730106 01346572-9------- Sega Saturn Controller
+07b50213 02134657--------- Firestorm D3
+07b50312 2301465789ab----- Techmobility X6-38V
+07b50314 2301465789ab----- Impact Black
+07b50315 2301465789ab----- USB Controller
+07b59903 24356879ab------- Firestorm 2
+08100001 2130674589ab----- PS1 Controller
+08100003 2130674589ab----- PS2 Controller
+0810e101 2130456789------- Havit HV G60
+0810e501 213045-689------- NEXT SNES Controller
+081fe401 213045--89------- Super Famicom Controller
+08388918 1203d5e7-9------- AtGames Legends Gamer Pro
+09250005 2103674598ab----- PS3 Controller
+092503e8 1032--6789--a---- Mayflash Wii Classic Adapter
+09251700 2130574698------- Joypad Adapter
+09251801 2130674598ab----- PS3 Controller
+09251802 2130674598ab----- Elecom PlayStation Adapter
+09252801 1256034789------- Mayflash Arcade Stick
+09258800 2130674598ab----- PS2 Controller
+09258866 2130674598ab----- MP 8866 Super Dual Box
+09258868 2130574698ab----- PS2 Controller
+09258888 2130674598ab----- PS2 Controller
+09262526 0123-----7--6---- GameCube Controller
+09268888 0123-6---7------- Cyber Gadget GameCube Controller
+09557210 987654--b032----- NVIDIA Shield
+09557214 ba9876--d354c---- NVIDIA Controller
+0955b400 012345--6789----- NVIDIA Virtual
+0a120001 01346789abde----- PS3 Controller
+0a5c8502 01466789ab------- iDroidCon
+0ae40702 4283-0-167--9---- Taito Egret II Mini Controller
+0ae40703 4283-0-167--9---- Taito Egret II Mini Control Panel
+0b0518e3 1023------------- ROG Chakram
+0b0518e5 1023------------- ROG Chakram
+0b051958 1023------------- ROG Chakram Core
+0b051a18 1023------------- ROG Chakram X
+0b051a1a 1023------------- ROG Chakram X
+0b051a1c 1023------------- ROG Chakram X
+0b054500 012345--9a78----- Nexus
+0b057905 01346789abdec---- ASUS ROG Kunai 3
+0b057906 01346789abdec---- ASUS ROG Kunai 3
+0b430003 2130674589ab-cefd EMS Production PS2 Adapter
+0b430005 0213-6---7---ba89 GameCube Controller
+0b490644 0134657289------- ASCII Seamic Controller
+0c120005 21306745b890----- Zeroplus Adapter
+0c120708 120345--89abc---- PS4 Controller
+0c120713 120345--89ab----- PS3 Controller
+0c120c31 2130674589------- Brook Super Converter
+0c120e10 120345--89ab----- Armor 3
+0c120e11 120345--89ab----- Pro5
+0c120e13 120345--89abc---- PS4 Controller
+0c120e15 120345--89abc---- PS4 Controller
+0c120e16 120345--89abc---- Steel Play Metaltech PS4 Controller
+0c120e18 120345--89abc---- PS4 Controller
+0c120e1e 120345--89abc---- PS4 Controller
+0c120e20 1203456789abc---- Brook Mars PS4 Controller
+0c120e21 1203456789abc---- Brook Mars PS4 Controller
+0c120ef1 120345--d9ab----- Brook PS2 Adapter
+0c120ef6 12035476c9--8---- P4 Gamepad
+0c120ef7 120345--89abc---- PS4 Controller
+0c120ef9 120345--89ab----- PS3 Controller
+0c121cf2 120345--89abc---- PS4 Controller
+0c121cf3 120345--89abc---- PS4 Controller
+0c121cf4 120345--89abc---- PS4 Controller
+0c121cf5 120345--89abc---- PS4 Controller
+0c121cf6 120345--89abc---- Elite
+0c121e10 120345--89abc---- Zeroplus P4 Gamepad
+0c121e11 120345--89abc---- PS4 Controller
+0c121e12 120345--89abc---- PS4 Controller
+0c121e18 120345--89abc---- PS4 Controller
+0c121e19 120345--89abc---- PS4 Controller
+0c121e1c 120345--89abc---- SnakeByte 4S PS4 Controller
+0c1257a8 120345--89ab----- Gator Claw
+0c1257a9 120345--89abc---- PS4 Controller
+0c1257aa 120345--89abc---- PS4 Controller
+0c1257ab 120345--89ab----- Warrior Joypad JS083
+0c128802 012345ab7689----- Nyko Airflo Xbox Controller
+0c12880a 012345ab7689----- Xbox Controller
+0c128810 012345--6789----- Xbox Controller
+0c12f11c 120345--89ab----- PS3 Controller
+0c454320 0123456789ab----- Xeox SL6556BK
+0ca30024 2130647589------- Sega Mega Drive Mini 6B Controller
+0ca30025 21-----5-9------- Sega Genesis Mini 3B Controller
+0ca30027 2130-4-589------- Astro City Mini
+0ca30028 2130-4-589------- Astro City Mini
+0d280202 0123----45------- Miller Lite Cantroller
+0d9d3011 0123465789ab----- Sanwa PlayStation Adapter
+0d9d3013 0123465789ab----- PS2 Controller
+0e120c12 120345--89abc---- PS4 Controller
+0e160c12 120345--89abc---- PS4 Controller
+0e191001 10------32------- Aquaplus Piece
+0e4c3510 012345ab7689----- Gamester
+0e601110 21--456789--c---- Retro Fighters Brawler64 Pro
+0e6f0003 2130674589ab----- XGear
+0e6f0109 1203456789--c---- PDP PS3 Versus Fighting
+0e6f0111 1203456789abc---- Afterglow PS3 Controller
+0e6f0113 012345--6789----- Afterglow Xbox Controller
+0e6f0114 1203456789abc---- Afterglow PS3 Controller
+0e6f0119 1203456789abc---- Afterglow PS3 Controller
+0e6f011a 1203456789abc---- Afterglow PS3 Controller
+0e6f011e 1203456789abc---- Rock Candy PS3 Controller
+0e6f011f 012345--6789----- Rock Candy
+0e6f0124 1203456789--c---- Injustice PS3 Fightstick
+0e6f0128 1203456789abc---- Rock Candy PS3 Controller
+0e6f012f 1203456789abc---- Rock Candy PS3 Controller
+0e6f0130 1203456789abc---- EA Sports PS3 Controller
+0e6f0132 1203456789abc---- Battlefield 4 PS3 Controller
+0e6f0139 012345--6789----- Afterglow Xbox Controller
+0e6f0146 012345--6789----- Rock Candy
+0e6f0164 012345--6789----- BF One
+0e6f0180 1203456789abc---- Faceoff Pro Nintendo Switch Controller
+0e6f0181 1203456789abc---- Faceoff Deluxe Pro Nintendo Switch Contr
+0e6f0184 1203456789abc---- Faceoff Deluxe Nintendo Switch Controlle
+0e6f0185 1023456789abc---- PDP Fightpad Pro GameCube Controller
+0e6f0187 1203456789abc---- Rock Candy Nintendo Switch Controller
+0e6f0188 1203456789abc---- Afterglow Deluxe Nintendo Switch Control
+0e6f0189 1203456789abc---- PDP Realmz Nintendo Switch Controller
+0e6f0203 1203456789--c---- Victrix PS4 Pro Fightstick
+0e6f0207 1203456789a-c---- Victrix PS4 Pro Fightstick
+0e6f0213 012345--6789----- Afterglow Xbox Controller
+0e6f0214 1203456789abc---- Afterglow PS3 Controller
+0e6f02a8 012345--6789----- Xbox One Controller
+0e6f02c8 012345--679a----- Xbox One Controller
+0e6f0301 012345--6789----- Logic3
+0e6f0401 012345--6789----- Logic3
+0e6f0413 012345--6789----- Afterglow Xbox Controller
+0e6f1113 2310456789abc---- Saffun Controller
+0e6f1314 1203456789abc---- Afterglow Xbox Controller
+0e6f6302 1203456789abc---- Afterglow PS3 Controller
+0e8f0003 2130456789ab----- PS3 Controller
+0e8f0008 2130456789ab----- Speedlink Strike FX
+0e8f0012 0123465789ab----- Acme GA02
+0e8f0013 2130456789------- Logic3
+0e8f0041 10436572-8------- PlaySega
+0e8f1006 213067458b9a----- GreenAsia
+0e8f1009 213067458b9a----- Sony DualShock 2
+0e8f1114 1203456789ab----- Gamo2 Divaller
+0e8f3010 01345672-9------- Mayflash Saturn Adapter
+0e8f3013 1203678-89------- Mayflash N64 Adapter
+0e8f310d 1203456789abc---- Gamepad 3 Turbo
+0e8f310f 0132456789ab----- EXEQ
+0e8f3114 1203456789abc---- PS3 Controller
+0f000001 10------23------- NES Controller
+0f0d0009 1203456789abc---- Hori Pad 3 Turbo
+0f0d000a 0123458967------- Hori DOA
+0f0d000c 012345ab6789----- HEXT
+0f0d000d 012345ab7689----- Hori Fightstick EX2
+0f0d0010 1203456789ab----- Hori Fightstick
+0f0d0011 1203456789abc---- Hori Real Arcade Pro 3
+0f0d0013 1203456789ab----- Horipad 3W
+0f0d001b 0123458967------- Hori Real Arcade Pro VX
+0f0d0021 1203456789ab----- Hori Fightstick V3
+0f0d0022 1203456789--c---- Hori Real Arcade Pro V3
+0f0d0025 1203456789--c---- Hori Fighting Commander 3
+0f0d0026 1203456789ab----- Hori Real Arcade Pro 3P
+0f0d0027 1203456789--c---- Hori Fightstick V3
+0f0d002d 1203456789--c---- Hori Fighting Commander 3 Pro
+0f0d0032 1203456789ab----- Hori Fightstick 3W
+0f0d003d 1203a5b78946----- Hori Real Arcade Pro N3
+0f0d0040 1203574689--c---- Hori Fightstick Mini 3
+0f0d0042 1203456789ab----- Horipad A
+0f0d0049 1203456789abc---- Hatsune Miku Sho PS3 Controller
+0f0d004b 1203456789ab----- Hori Real Arcade Pro 3W
+0f0d004d 1203456789abc---- Hori Pad A
+0f0d0051 1203456789ab----- Hori Fighting Commander PS3 Controller
+0f0d0054 1203456789abc---- Hori Pad 3
+0f0d0055 120345--89abc---- Horipad 4 FPS
+0f0d005b 1203456789abc---- Hori Real Arcade Pro V4
+0f0d005c 1203456789abc---- Hori Real Arcade Pro V4
+0f0d005e 120345--89--c---- Hori Fighting Commander 4 PS4 Controller
+0f0d005f 1203456789--c---- Hori Fighting Commander 4 PS3 Controller
+0f0d0064 1203456789ab----- Horipad 3TP
+0f0d0066 120345--89abc---- Horipad 4 PS4 Controller
+0f0d0067 012345--679a----- Horipad One
+0f0d006a 120345--89abc---- Hori Real Arcade Pro 4
+0f0d006b 1203456789abc---- Hori Real Arcade Pro 4
+0f0d006e 1203456789abc---- Horipad 4 PS3 Controller
+0f0d006f 120345--89ab----- Hori Real Arcade Pro 4 VLX
+0f0d0070 1203456789abc---- Hori Real Arcade Pro 4 VLX
+0f0d007b 1203456789ab----- TAC GEAR
+0f0d0084 1203456789abc---- Hori Fighting Commander 5
+0f0d0085 1203456789abc---- Hori Fighting Commander 2016 PS3 Control
+0f0d0086 012345--6789----- Hori Fighting Commander Xbox 360 Control
+0f0d0087 1203456789--c---- Hori Fighting Stick mini 4 PS4 Controlle
+0f0d0088 1203456798--c---- Hori Fighting Stick mini 4 PS3 Controlle
+0f0d008a 120345--89abc---- Hori Real Arcade Pro 4
+0f0d008b 1203456789abc---- Hori Real Arcade Pro 4
+0f0d008c 012345--6789----- Hori Real Arcade Pro P4
+0f0d0092 1203456789------- Hori Pokken Tournament DX Pro
+0f0d009c 120345--89abc---- Hori TAC Pro
+0f0d00a0 120345--8dab----- Hori Grip TAC4
+0f0d00a5 1203456789abc---- Hori Miku Project Diva X HD PS4 Controll
+0f0d00a6 1203456789abc---- Hori Miku Project Diva X HD PS4 Controll
+0f0d00aa 1203456789ab----- Hori Real Arcade Pro S
+0f0d00ad 042136--b9------- RX Gamepad
+0f0d00ae 012345--6789----- Hori Real Arcade Pro N4
+0f0d00af 120345--89ab----- Hori Real Arcade Pro VHS
+0f0d00ba 012345--6789----- Hori Fighting Commander Xbox 360 Control
+0f0d00c0 012345--6789----- Hori Fightstick 4
+0f0d00c1 1203456789abc---- Horipad Nintendo Switch Controller
+0f0d00c9 1203456789ab----- Hori Taiko Controller
+0f0d00d8 01239a--4678-bcde Hori Real Arcade Pro S
+0f0d00dc 012345--6789----- Horipad Switch
+0f0d00ee 1203456789abc---- Horipad Mini 4
+0f0d00f6 0123456789ab----- Horipad Nintendo Switch Controller
+0f0d0101 1203456789ab----- Hori Mini Hatsune Miku FT
+0f0d0104 012345--6789----- Onyx
+0f0d0123 01346789abde----- Hori PS4 Controller Light
+0f0d0137 103245--6789----- Hori Fightstick Mini
+0f0d0138 12------89------- Hori PC Engine Mini Controller
+0f0d0162 1203456789ab----- Hori Fighting Commander Octa
+0f0d0164 012345--6789----- Hori Fighting Commander Octa
+0f0d0196 01346789abdec---- Horipad Steam
+0f0d0202 1032456789abc---- Horipad O Nintendo Switch 2 Controller
+0f0d1011 013467---bde----- GameStick Controller
+0f300107 2130456789ab----- USB Controller
+0f30010a 2130674598ab----- 3 In 1 Conversion Box
+0f30010b 2130456789ab----- GGE909 Recoil
+0f300110 2301465789ab----- Saitek P480 Rumble
+0f300111 23014657-9ab8---- Saitek Rumble
+0f300112 2301465789ab----- Saitek Dual Analog
+0f300202 012345--6789----- Bigben
+0f301012 012345---9------- Qanba Joystick Plus
+0f301100 120345678a------- Qanba Arcade Stick 1008
+0f301101 120345--89ab----- Qanba 2
+0f301102 1023456789ab----- Qanba 2P
+0f301112 1203456789ab----- Qanba Joystick
+0f301116 12034567a8--9---- Qanba Arcade Stick 4018
+10010002 01346789abdec---- ThundeRobot G30
+10029000 10438967abde----- FC30 Pro
+100801e5 10346789abdec---- Anbernic Game Pad
+10381412 013467--cb------- SteelSeries Free
+10381418 012345--i9abjcdef SteelSeries Stratus XL
+10381430 012345--6789a---- SteelSeries Stratus Duo
+10381431 012345--6789a---- SteelSeries Stratus Duo
+10381441 01346789abdef---- SteelSeries Nimbus Cloud
+10800009 01346789ab------- 8BitDo F30 Arcade Stick
+10c482c0 1203456789ab----- KADE
+10f5018f 0123456789abc---- PDP Afterglow Wave Nintendo Switch Contr
+11c04001 120345--89abc---- GameStop PS4 Fun Controller
+11c05041 0213465789ab----- Sanwa Micro Grip Pro
+11c05043 103246578-ab----- Sanwa Micro Grip P3
+11c05044 01346879ceab----- Sanwa Online Grip
+11c05100 01346789abde----- Satechi Controller
+11c05202 0134657289------- Sanwa Easy Grip
+11c05213 674501--23------- Battalife Joystick
+11c05500 2130456789ab----- Tronsmart
+11c05503 1203456789ab----- Acrux
+11c05505 2130456789ab----- Betop Controller
+11c05506 2130456789ab----- Betop Controller
+11c09105 2130456789ab----- Speedlink Torid
+11c29107 2130456789ab----- Nacon GC101 1.03
+11c60010 01346789--de----- Tencent Xianyou Gamepad
+11c955f0 0123456789ab----- Nacon GC100XF
+11eca7e1 0123456789ab----- Nintendo Switch
+11ff3331 2301456789ab----- DualForce
+11ff3340 213045678fab----- JPD FFB
+11ff3341 2130674589ab----- USB Controller
+11ff3347 2130456789a------ Ramox FPS Controller
+12092f07 0134-----b------- OrangeFox86 DreamPicoPort
+12098844 021389ab4567----- MUSIA PlayStation 2 Input Display
+12340004 76--dc5--4---3210 RetroUSB N64 RetroPort
+12340013 230154678-------- Super Racer
+1234bead 01239abcf4deg5678 vJoy Device
+1235ab11 1203456789ab----- 8BitDo F30 Arcade Joystick
+1235ab12 213045--67------- 8BitDo NES30
+1235ab20 01434567ab------- 8BitDo SN30
+12415004 213067458b9a----- Twin Shock
+12415044 23014567ab89----- Elecom U1012
+12415045 0213465789ab----- Sanwa Micro Grip Pro
+124b4d01 0123456789bca---- Nyko Airflo EX
+12924643 01------23------- NES Controller
+1292464b 10------ab------- NES Adapter
+12924745 0134-572-6------- Retro Bit Sega Genesis Adapter
+12924e47 0132----89------- NeoGeo X Arcade Stick
+12925346 041567--23------- SNES Controller
+12ab0301 012345--6789----- Afterglow Xbox Controller
+12bdc001 2130456789ab----- Nebular
+12bdc003 1203456789ab----- Joypad Alpha Shock
+12bdd012 012345--67------- USB Controller
+12bdd013 01345267-8------- Retrolink Sega Saturn Classic Controller
+12bdd015 213045--89------- Retrolink SNES Controller
+12bdd110 0123------------- Sanwa 4Button
+12bde001 2130674589ab----- Leadership
+12bde002 213067458b9a----- Dual Vibration Joystick
+13451000 0123456789ab----- Genius Maxfire Grandias 12
+13453008 0123456789ab----- Defender Game Racer X7
+145f012a 01346572--------- Trust Predator GM1200
+145f01c5 2130456789abc---- Trust Gamepad
+146b0301 0132456789abc---- Bigben PS3 Controller
+146b0302 0123456789abc---- USB Controller
+146b0303 0123456789abc---- PS2 Controller
+146b0611 1203456789abc---- Nacon Revolution 3 PS4 Controller
+146b0902 1203456789ab----- Bigben
+146b0c01 0123456789abc---- Nacon GC400ES
+146b0d01 120345--89abc---- Revolution Pro Controller
+146b0d02 120345--89abc---- Revolution Pro Controller 2
+146b0d08 1203456789ab----- Nacon Revolution Unlimited Pro Controlle
+146b0d10 1203456789abc---- Nacon Revolution Infinity PS4 Controller
+146b0d13 120345--89abc---- Revolution Pro Controller 3
+146b5500 0123456789abc---- Bigben PS3 Controller
+146ba101 012345--8967a---- Orange Controller
+14d86208 1203574689--c---- HitBox Edition Cthulhu
+14d8a001 1203456789ab----- TE Kitty
+14d8cd07 1203456789ab----- Cthulhu
+14d8face 1203456789ab----- Cthulhu
+14fe232a 01234657--ab-cefd Sony PlayStation Adapter
+153202a6 012345--6789abecd Razer Huntsman V3 Pro
+15320300 012345--6789----- Razer Hydra
+15320401 120345--89abc---- Razer Panthera PS4 Controller
+15320402 1203456789abc---- Razer Panthera PS3 Controller
+15320705 01346789abde----- Razer Raiju Mobile
+15320707 01346789abde----- Razer Raiju Mobile
+15320900 012345--c789a---- Razer Serval
+15320a03 012345--6789----- Wildcat
+15320a14 012345--6789----- Wolverine
+15321000 120345--89ab----- Razer Raiju
+15321004 120345--89ab----- Razer Raiju UE
+15321007 120345--89ab----- Razer Raiju TE
+15321009 120345--89ab----- Razer Raiju UE
+1532100a 1203456789ab----- Razer Raiju TE
+15321100 120345--89abc---- Razer Raion PS4 Fightpad
+15e43f10 012345ab6789----- Batarang
+162ebeef 012345ab67------- Xbox 360 Controller
+1689fd00 012345--6789----- Onza TE
+1689fd01 012345--6789----- Onza CE
+1689fe00 012345--6789----- Sabertooth
+16c005e1 1203456789------- XinMo Dual Arcade
+16c00a99 01-----2-3------- Mega Drive Controller
+16d00a60 1302678945ef-abcd 4Play Adapter
+16d00d04 1302678945ef-abcd 4Play Adapter
+16d00d05 1302678945ef-abcd 4Play Adapter
+16d00d06 1302678945ef-abcd 4Play Adapter
+16d00d07 1302678945ef-abcd 4Play Adapter
+17810a96 405167--23------- SNES Controller
+17810a9d 041567--23------- SNES Controller
+187c0600 1203456789ab----- Alienware Dual Compatible PlayStation Co
+18d12c40 013467----de----- ADT1
+18d19400 012345cb8967a---- Google Stadia Controller
+19150040 rqponmlkjihg6---- Flydigi Vader 2
+19157856 01346789abde----- Uniplay U6
+19490402 01346789abde----- Ipega PG9023
+19490403 01346789abde----- Ipega PG9087
+19490409 01346789abde----- Mobapad Chitu HD
+19490419 012345--67ab8---- Amazon Luna Controller
+19fa0607 2130456789ab----- Team 5
+19fa8d91 2130674598ab----- 3 In 1 Conversion Box
+19fafff0 2130456789ab----- Acteck AGJ 3200
+1a152262 2130674598ab-cefd Dual Plus PlayStation Adapter
+1a340203 1203456789abc---- Hama Scorpad
+1a340401 5612034789--a---- Qanba Joystick Q4RAF
+1a340801 012345--8987----- EXEQ RF Gamepad
+1a340802 012345--6789----- Speedlink 6555
+1a340806 0123456789abc---- Xeox
+1a340809 0123456789ab----- Speedlink 6566
+1a340823 0123456789abc---- USB Controller
+1a340836 1203456789abc---- Afterglow PS3 Controller
+1a34f705 2310-7---9---cefd GameCube Controller
+1a5c3033 0123647589ab----- Genius MaxFire Grandias 12V
+1bad028e 012345--6789----- Xbox 360 Controller
+1badf016 012345--6789----- Xbox 360 Controller
+1badf023 012345--7689----- MLG
+1badf028 012345ab67------- Fightpad
+1badf02e 012345676789----- Fightpad
+1badf038 0123458967------- Fightpad TE
+1badf03e 0123458967------- MLG Fightstick TE
+1badf501 012345ab6789----- Horipad EXT2
+1badf502 012345ab76------- Hori Real Arcade Pro VX
+1badf900 012345ab6789----- Afterglow Xbox Controller
+1badf901 012345--6789----- BB 070
+1badfd00 012345ab6789----- Xbox 360 Controller
+1badfd01 012345--6789----- Xbox 360 Controller
+1c101c17 2130456789ab----- uRage Gamepad
+1c101c18 2130454789ab----- Essential
+1c1a0100 1203456789------- Datel Arcade Joystick
+1c590024 012345--67------- THEC64 Joystick
+1c590026 2130----67------- THEGamepad
+1c5a0024 340125--76------- Capcom Home Arcade Controller
+1c5b0024 340125--76------- Capcom Home Arcade Controller
+1c5b0025 340125--76------- Capcom Home Arcade Controller
+1d570020 012345--67------- Tomee SNES Adapter
+1d570021 10------23------- Tomee NES Adapter
+1d790009 013467---bde----- Nyko Playpad
+1d790301 2130674589--a---- Dual Box Wii
+1dd8000b 53428967cdab----- Buffalo BSGP1601 Series
+1dd8000e 0145627398ab----- iBuffalo AC02 Arcade Joystick
+1dd8000f 2130674589ab----- iBuffalo BSGP1204 Series
+1dd80010 2130674589ab----- iBuffalo BSGP1204P Series
+1e1a0c12 120345--89abc---- PS4 Controller
+1f4f0008 1203456789------- PS3 Controller
+20029000 10436789abde----- 8BitDo NES30 Pro
+20060118 0123674598ab----- EMS TrioLinker Plus II
+20158201 2130456789ab----- NGDS
+20bc1260 2130456789ab----- Betop 2126F
+20bc1263 2130456789ab----- Betop Controller
+20bc1264 2130456789ab----- Betop Controller
+20bc2163 2130456789ab----- Betop Controller
+20bc5052 013467892fd5b---- Beitong G3
+20bc5500 01346789abdec---- Betop BFM
+20bc6050 01346789abdec---- Xiaomi XMGP01YM
+20bc9100 2130456789ab----- EasySMX Controller
+20d60060 1203456789abc---- Tournament PS3 Controller
+20d60dad 012345--6789----- Moga Pro
+20d6319f 1203456789abc---- Pro Ex mini PS3 Controller
+20d64026 01346789abdec---- PowerA OPS Controller
+20d64033 01346789abdec---- PowerA OPS Pro Controller
+20d6571d 1203456789abc---- Nyko Airflo PS3 Controller
+20d6576d 1203456789abc---- OPP PS3 Controller
+20d65795 1203456789abc---- Pro Elite PS3 Controller
+20d657c7 1203456789abc---- Pro Ex mini PS3 Controller
+20d657e5 1203456789abc---- Batarang PlayStation Controller
+20d66271 012345--6789----- Moga Pro
+20d6792a 120345--89abc---- BDA PS4 Fightpad
+20d689e5 012345--6789----- Moga 2
+20d6a710 1203456789abc---- Mayflash Magic NS
+20d6a711 1203456789abc---- PowerA Core Controller
+20d6a712 1203456789abc---- PowerA Fusion Nintendo Switch Fight Pad
+20d6a713 1203456789abc---- PowerA Nintendo Switch Controller
+20d6a714 1203456789abc---- PowerA Spectra Nintendo Switch Controlle
+20d6a720 1203456789abc---- PowerA Advantage Nintendo Switch 2 Contr
+20d6ca6d 1203456789abc---- PowerA Pro Ex
+20e85860 2130456789ab----- Cideko AK08b
+21850000 1203456789ab----- Final Fantasy XIV Online Controller
+21850102 1203456789ab----- FF GP1
+21f80019 2130674598------- Shogun Bros Chameleon X1
+22220060 1203-56779ab----- Macally
+22ba0107 0132456789ab----- Technology Innovation PS2 Adapter
+22ba1020 0132456789ab----- PS3 Controller
+2345e015 0123456789abc---- Mobapad Chitu HD
+2378100a fedcba--76985---- Onlive Controller
+248a8266 3140----76------- R1 Mobile Controller
+24c65300 012345ab6789----- Xbox 360 Controller
+24c6531a 012345ab6789----- Pro Ex Mini
+24c6543a 012345--6789----- Xbox One Controller
+24c65b02 012345--6789----- GPX
+24c65d04 012345--6789----- Sabertooth
+24c6891a 01346789abdec---- Moga XP5X Plus
+24c6891b 01346789abdec---- Moga XP5X Plus
+24c6892a 01346789abdef---- Moga XP5A Plus
+24c6892b 01346789abdec---- Moga XP5A Plus
+24c6fafd 012345--6789----- Xbox 360 Controller
+24c6fafe 012345--679a8---- Rock Candy Controller
+25600570 21--456789--c---- Retro Fighters Brawler64 Pro
+25630523 2130456789ab----- USB Vibration Joystick
+25630526 01346789abdec---- HJD X
+25630527 01346789abde----- ShanWan Gamepad
+25630575 2130456789abc---- PS3 Controller
+25630578 2130456789-bc---- Retro Fighters D6
+25630623 01346789abde----- Sony PlayStation Controller
+25630676 013467--abde----- BSP Y04
+25b60001 301245---7---ba98 Gametel GT004 01
+25f083c1 1203456789abc---- Sony PlayStation Controller
+25f083c2 2130456789abc---- Gioteck PlayStation Controller
+25f083c3 2130456789ab----- Gioteck VX2 PlayStation Controller
+25f083c4 2130456789ab----- Gioteck VX2 PlayStation Controller
+25f0c121 2130456789ab----- Gioteck PS3 Controller
+25f0c131 2130456789ab----- Gioteck PS3 Controller
+27173144 0134678-abdek---- Xiaomi Controller
+27175033 013467--abdec---- Xiaomi XMGP01YM
+27f80bbf 679acdefghjki---- Razer Kishi
+28100009 104367--ab------- 8BitDo SFC30
+28360001 031245----67e89ab OUYA Controller
+28880503 01234567----8---- V5 Game Pad
+288b0003 041567--23------- SNES Controller
+289b0002 76------54------- Raphnet NES Adapter
+289b0003 041567--23------- Raphnet SNES Adapter
+289b0005 12036745-9------- Raphnet Saturn Adapter 2.0
+289b0008 21a9-----3---4567 Raphnet Dreamcast Adapter
+289b0018 21bcd08a43------- Raphnet Jaguar Adapter
+289b001e 0123------------- Raphnet Vectrex Adapter
+289b0023 01--625-43------- Raphnet 3DO Adapter
+289b0026 140567---3------- Raphnet SNES Adapter
+289b002b 1405678923--acdef Raphnet Wii Classic Adapter
+289b002c 1405678923--acdef Raphnet Wii Classic Adapter
+289b002e 140567---3------- Raphnet SNES Adapter
+289b002f 140567---3------- Raphnet SNES Adapter
+289b0032 0718-2---3---abcd Raphnet GC and N64 Adapter
+289b003c 01--452--3---abcd Raphnet N64 Adapter
+289b0043 01346572-8---cdef Raphnet Saturn
+289b0044 1203678954ab-cdef Raphnet PlayStation Adapter
+289b0056 140567--23------- Raphnet SNES Adapter
+289b0057 140567--23------- Raphnet SNES Adapter
+289b0060 0718-2---3---abcd Raphnet GC and N64 Adapter
+289b0061 01--452--3---abcd Raphnet N64 Adapter
+289b0062 0718-245-3---abcd Raphnet GameCube Adapter
+289b0063 01--452--3---abcd Raphnet N64 Adapter
+289b0064 01--452--3---abcd Raphnet N64 Adapter
+289b0069 01--625-43------- Raphnet 3DO Adapter
+289b0080 1405678923--acdef Raphnet Wii Classic Adapter
+289b00d0 1054-----3---cdef Raphnet Dreamcast Adapter
+28de11fc 012345--679a----- Steam Virtual Gamepad
+28de11ff 012345--6789----- Steam Virtual Gamepad
+2c222000 120345--89--c---- Qanba Drone Arcade Stick
+2c222300 120345--d9abc---- Qanba Obsidian Arcade Stick PS4 Controll
+2c222302 1203456789abc---- Qanba Obsidian Arcade Stick PS3 Controll
+2c222500 120345--89abc---- Qanba Dragon Arcade Joystick
+2dc802e0 01------76------- 8BitDo N30
+2dc80651 01348697ab--2---- 8BitDo M30
+2dc81003 013467--ab------- 8BitDo N30
+2dc81080 013467--ab------- 8BitDo N30
+2dc82100 01346789abde----- 8BitDo SN30 Pro
+2dc82101 01346789abdec---- 8BitDo Xbox One SN30 Pro
+2dc82810 013467--ab------- 8BitDo F30 Arcade Joystick
+2dc82820 10436789abde2---- 8BitDo N30
+2dc82830 104367--ab------- 8BitDo SFC30
+2dc82840 10436789abde2---- 8BitDo SN30
+2dc82862 104367--ab------- 8BitDo SN30
+2dc82865 10436789abde2---- 8BitDo N30 Pro 2
+2dc82869 01--6789-b--c---- 8BitDo N64
+2dc8286a 0314-a---bde----- 8BitDo GameCube
+2dc83000 104367--ab------- 8BitDo SN30
+2dc83001 10436789abde2---- 8BitDo SF30
+2dc83011 01346789abdec---- 8BitDo Ultimate
+2dc83012 01346789abdec---- 8BitDo Ultimate
+2dc83013 013467--abdec---- 8BitDo Ultimate
+2dc83015 01346789abdec---- 8BitDo Ultimate C
+2dc83016 01346789abdec---- 8BitDo Ultimate C
+2dc83017 01346789abdec---- 8BitDo Ultimate C
+2dc83019 01--6789abd-c---- 8BitDo 64
+2dc8301b 01346789abdec---- 8BitDo Ultimate 2C
+2dc8301c 01346789abdec---- 8BitDo Ultimate 2C
+2dc8301d 01346789abdec---- 8BitDo Ultimate 2C
+2dc83100 01346789abde2---- 8BitDo Adapter
+2dc83101 10436789abde2---- 8BitDo Receiver
+2dc83102 10436789abde2---- 8BitDo Receiver
+2dc83103 10436789abde2---- 8BitDo Receiver
+2dc83104 10436789abde2---- 8BitDo Receiver
+2dc83105 01346789abde2---- 8BitDo Adapter 2
+2dc8310a 01346789abdec---- 8BitDo Ultimate 2C
+2dc83230 104367--ab------- 8BitDo Zero 2
+2dc83810 10436789abde2---- 8BitDo F30 Pro
+2dc83820 10436789abde2---- 8BitDo NES30 Pro
+2dc83830 01--67a--b------- 8BitDo N64
+2dc85001 1043-6-7ab------- 8BitDo M30
+2dc85006 01348697ab--2---- 8BitDo M30
+2dc85101 0134-6-7ab------- 8BitDo M30
+2dc85103 104367--ab------- 8BitDo SN30
+2dc85104 10------ab------- 8BitDo N30
+2dc85107 01346789ab------- 8BitDo P30
+2dc85108 01346789ab------- 8BitDo P30
+2dc85109 10------ab------- 8BitDo Dogbone
+2dc85111 10436789abdec---- 8BitDo Lite SE
+2dc85112 10436789abdec---- 8BitDo Lite 2
+2dc86000 10436789abde----- 8BitDo SF30 Pro
+2dc86001 10436789abde2---- 8BitDo SN30 Pro
+2dc86002 10436789abde2---- 8BitDo SN30 Pro Plus
+2dc86003 10436789abdec---- 8BitDo Pro 2
+2dc86006 10436789abdec---- 8BitDo Pro 2
+2dc86009 10436789abdec---- 8BitDo Pro 3
+2dc86012 01346789abdec---- 8BitDo Ultimate 2
+2dc86100 10436789abde2---- 8BitDo SF30 Pro
+2dc86101 10436789abde2---- 8BitDo SN30 Pro
+2dc86102 10436789abde2---- 8BitDo SN30 Pro Plus
+2dc86103 10436789abdec---- 8BitDo Pro 2
+2dc86728 01348697-a------- 8BitDo S30
+2dc89000 10436789abde2---- 8BitDo FC30 Pro
+2dc89001 10436789abde2---- 8BitDo N30 Pro
+2dc89002 01--67a--b------- 8BitDo N64
+2dc89012 104367--ab------- 8BitDo SN30
+2dc89015 10436789abde2---- 8BitDo N30 Pro 2
+2dc89018 104367--ab------- 8BitDo Zero 2
+2dc89020 10436789ab--c---- 8BitDo Micro
+2dc89025 013467--ab--c---- 8BitDo NEOGEO
+2dc8ab11 10436789abde2---- 8BitDo F30 Arcade Joystick
+2dc8ab12 104367--ab------- 8BitDo NES30
+2dc8ab20 10436789abde2---- 8BitDo SN30
+2dc8ab21 104367--ab------- 8BitDo SFC30
+2e240bff 12--456--9------- Hyperkin N64 Adapter
+2e24200a 012345--89------- Hyperkin Scout Premium SNES Controller
+2e24200b 10--45e--9------- Hyperkin Admiral N64 Controller
+2e24386a 01--23--45------- Hyperkin Trooper 2
+2e24486a 372601--54------- Hyperkin RetroN Sq
+2e8a10dd 0213ab--hg89i4567 Hand Held Legend GC Ultimate
+2e8a10df 1032ab--hg89i4567 Hand Held Legend ProGCC
+2e957725 120345--89abc---- Scuf PS4 Controller
+2f24002d 2130456789abc---- JYS Adapter
+2f240037 1203456789--c---- Mayflash F101
+2f240039 1203456789ab----- Mayflash F300 Elite Arcade Joystick
+2f24006e 14038967ab------- USB Controller
+2f240073 14036789abdec---- Mayflash Magic NS
+2f24008a 14036789abdec---- JYS Adapter
+2f2400f4 12--456--9------- Mayflash N64 Adapter
+2f2400f5 21--456--9------- Mayflash N64 Adapter
+2f24200a 012345--89------- Hyperkin Scout
+2f24b700 012345457689----- ESM 9110
+32501001 01------43--2---- Atari VCS Classic Controller
+32501002 012345--a9678---- Atari VCS Modern Controller
+32850d17 120345--89abc---- Nacon Revolution 5 Pro
+32850d19 120345--89abc---- Nacon Revolution 5 Pro
+35070004 1203456789abc---- Zenaim Arcade Controller
+35371004 012345--6789----- GameSir T4 Kaleid
+35371007 01346789abdec---- Anbernic RG P01
+35371022 01346789abde----- GameSir G7 Pro
+35371046 01346789abdec---- Anbernic RG P01
+35371094 01346789abdec---- GameSir Tegenaria Lite
+35371116 01346789abdec---- GameSir X5 Lite
+358a0102 4578abcdefhig---- Backbone One
+358a0201 4578abcdefhig---- Backbone One
+358a0203 4578abcdefhig---- Backbone One
+358a0204 4578abcdefhig---- Backbone One
+362c0001 4512a8--6309-dfeg Yawman Arrow
+37d72816 ba9876543210----- Flydigi Vader 5S Pro
+38200009 10436789abde----- 8BitDo NES30 Pro
+38d21010 013425--gj9a6---- Void Genesis
+38d21012 013425--gj9a6---- Void Genesis
+53476d61 0123456789ab----- GameStop
+62dda715 1203456789abc---- PowerA Fusion Nintendo Switch Arcade Sti
+62dda716 1203456789abc---- PowerA Fusion Pro Nintendo Switch Contro
+64696469 1203456789ab----- iDroidCon Controller
+66660667 213067458b9a-cefd Sony PlayStation Adapter
+66668801 2130674598ab----- USB Controller
+66668802 2130674598ab-cefd TigerGame PlayStation Adapter
+66668804 2130674598ab-cefd TigerGame PlayStation Adapter
+67082666 2130456789ab----- RadioShack
+73310001 01346789abde----- Sony DualShock 3
+75450104 1203456789abc---- Cobra
+75451122 1203456789abc---- Szmy Power PC Gamepad
+80001002 01346789ab------- 8BitDo F30
+82828001 4501263789------- Keio
+83800003 2130456789ab----- Betop Controller
+88880308 213045678b9ac---- PS3 Controller
+88880408 edfcab890312g4675 PS3 Controller
+98860025 120345--89abc---- Astro C40 TR PS4 Controller
+acc4801c 1203674589abc---- KidzPlay Adventure PlayStation Controlle
+f0000003 150467--23------- RetroUSB RetroPad
+f0000008 1256-7-3-0------- Sega Saturn Controller
+f00000f1 150467--23------- RetroUSB Super RetroPort
+f7660001 23014567ab89----- Game VIB Joystick
+ffff0000 3210ba549876----- Mocute M053
